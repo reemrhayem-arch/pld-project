@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pt
+.venv/
+*.zip
+fix_model.py
+Data.csv

@@ -1,0 +1,13 @@
+{
+  "sentiment_model": "CAMeL-Lab/bert-base-arabic-camelbert-da-sentiment",
+  "ner_model": "hatmimoha/arabic-ner",
+  "yolo": "yolo11m.pt",
+  "whisper": "faster-whisper small (int8, cpu)",
+  "seed": 42,
+  "transformers": "4.57.6",
+  "torch": "2.16.0",
+  "ultralytics": "8.4.254",
+  "faster-whisper": "1.2.1",
+  "apify-client": "1.12.2",
+  "pandas": "3.1.2"
+}

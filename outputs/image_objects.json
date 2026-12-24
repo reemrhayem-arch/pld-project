@@ -1,0 +1,486 @@
+{
+  "image4.jpg": [
+    {
+      "class": "Person",
+      "label": "person",
+      "confidence": 0.8507,
+      "bbox": [
+        569,
+        201,
+        646,
+        259
+      ],
+      "color": "black",
+      "size": "small",
+      "position": "center"
+    },
+    {
+      "class": "Tv",
+      "label": "tv",
+      "confidence": 0.7778,
+      "bbox": [
+        322,
+        52,
+        633,
+        237
+      ],
+      "color": "blue",
+      "size": "medium",
+      "position": "center"
+    },
+    {
+      "class": "Laptop",
+      "label": "laptop",
+      "confidence": 0.616,
+      "bbox": [
+        657,
+        254,
+        695,
+        278
+      ],
+      "color": "black",
+      "size": "small",
+      "position": "right"
+    }
+  ],
+  "image5.jpg": [
+    {
+      "class": "Person",
+      "label": "person",
+      "confidence": 0.8218,
+      "bbox": [
+        97,
+        110,
+        499,
+        957
+      ],
+      "color": "red",
+      "size": "large",
+      "position": "center"
+    },
+    {
+      "class": "Truck",
+      "label": "truck",
+      "confidence": 0.6953,
+      "bbox": [
+        4,
+        184,
+        206,
+        436
+      ],
+      "color": "gray",
+      "size": "medium",
+      "position": "left"
+    },
+    {
+      "class": "Car",
+      "label": "car",
+      "confidence": 0.6159,
+      "bbox": [
+        380,
+        204,
+        419,
+        241
+      ],
+      "color": "blue",
+      "size": "small",
+      "position": "right"
+    }
+  ],
+  "image9.jpg": [
+    {
+      "class": "Person",
+      "label": "person",
+      "confidence": 0.9236,
+      "bbox": [
+        337,
+        101,
+        546,
+        537
+      ],
+      "color": "black",
+      "size": "medium",
+      "position": "center"
+    },
+    {
+      "class": "Tie",
+      "label": "tie",
+      "confidence": 0.8772,
+      "bbox": [
+        121,
+        217,
+        164,
+        366
+      ],
+      "color": "black",
+      "size": "small",
+      "position": "left"
+    },
+    {
+      "class": "CellPhone",
+      "label": "cell phone",
+      "confidence": 0.4608,
+      "bbox": [
+        230,
+        306,
+        275,
+        328
+      ],
+      "color": "red",
+      "size": "small",
+      "position": "left"
+    }
+  ],
+  "image13.jpg": [
+    {
+      "class": "Person",
+      "label": "person",
+      "confidence": 0.9465,
+      "bbox": [
+        91,
+        1,
+        403,
+        256
+      ],
+      "color": "gray",
+      "size": "large",
+      "position": "center"
+    },
+    {
+      "class": "Tie",
+      "label": "tie",
+      "confidence": 0.8688,
+      "bbox": [
+        263,
+        183,
+        301,
+        260
+      ],
+      "color": "brown",
+      "size": "small",
+      "position": "center"
+    },
+    {
+      "class": "Chair",
+      "label": "chair",
+      "confidence": 0.6871,
+      "bbox": [
+        0,
+        80,
+        232,
+        256
+      ],
+      "color": "black",
+      "size": "large",
+      "position": "left"
+    }
+  ],
+  "image14.jpg": [
+    {
+      "class": "Person",
+      "label": "person",
+      "confidence": 0.9438,
+      "bbox": [
+        104,
+        37,
+        426,
+        342
+      ],
+      "color": "orange",
+      "size": "large",
+      "position": "center"
+    },
+    {
+      "class": "Tie",
+      "label": "tie",
+      "confidence": 0.8749,
+      "bbox": [
+        257,
+        210,
+        294,
+        346
+      ],
+      "color": "blue",
+      "size": "small",
+      "position": "center"
+    },
+    {
+      "class": "Refrigerator",
+      "label": "refrigerator",
+      "confidence": 0.5371,
+      "bbox": [
+        0,
+        46,
+        157,
+        341
+      ],
+      "color": "gray",
+      "size": "medium",
+      "position": "left"
+    }
+  ],
+  "image15.jpg": [
+    {
+      "class": "Person",
+      "label": "person",
+      "confidence": 0.9256,
+      "bbox": [
+        601,
+        140,
+        915,
+        495
+      ],
+      "color": "black",
+      "size": "medium",
+      "position": "right"
+    },
+    {
+      "class": "Tie",
+      "label": "tie",
+      "confidence": 0.8449,
+      "bbox": [
+        111,
+        211,
+        137,
+        324
+      ],
+      "color": "purple",
+      "size": "small",
+      "position": "left"
+    },
+    {
+      "class": "Chair",
+      "label": "chair",
+      "confidence": 0.7677,
+      "bbox": [
+        0,
+        217,
+        223,
+        486
+      ],
+      "color": "black",
+      "size": "medium",
+      "position": "left"
+    }
+  ],
+  "image16.jpg": [
+    {
+      "class": "Person",
+      "label": "person",
+      "confidence": 0.9113,
+      "bbox": [
+        84,
+        111,
+        173,
+        215
+      ],
+      "color": "brown",
+      "size": "medium",
+      "position": "left"
+    },
+    {
+      "class": "Couch",
+      "label": "couch",
+      "confidence": 0.761,
+      "bbox": [
+        171,
+        126,
+        332,
+        192
+      ],
+      "color": "brown",
+      "size": "medium",
+      "position": "center"
+    },
+    {
+      "class": "Tv",
+      "label": "tv",
+      "confidence": 0.3071,
+      "bbox": [
+        210,
+        35,
+        291,
+        94
+      ],
+      "color": "red",
+      "size": "small",
+      "position": "center"
+    }
+  ],
+  "image21.jpg": [
+    {
+      "class": "Person",
+      "label": "person",
+      "confidence": 0.934,
+      "bbox": [
+        557,
+        130,
+        820,
+        475
+      ],
+      "color": "gray",
+      "size": "medium",
+      "position": "right"
+    },
+    {
+      "class": "Tie",
+      "label": "tie",
+      "confidence": 0.8279,
+      "bbox": [
+        319,
+        212,
+        340,
+        301
+      ],
+      "color": "blue",
+      "size": "small",
+      "position": "center"
+    },
+    {
+      "class": "Truck",
+      "label": "truck",
+      "confidence": 0.3101,
+      "bbox": [
+        576,
+        71,
+        853,
+        341
+      ],
+      "color": "red",
+      "size": "medium",
+      "position": "right"
+    }
+  ],
+  "image24.jpg": [
+    {
+      "class": "Person",
+      "label": "person",
+      "confidence": 0.8909,
+      "bbox": [
+        254,
+        113,
+        323,
+        181
+      ],
+      "color": "blue",
+      "size": "small",
+      "position": "center"
+    },
+    {
+      "class": "Chair",
+      "label": "chair",
+      "confidence": 0.6385,
+      "bbox": [
+        425,
+        177,
+        499,
+        257
+      ],
+      "color": "black",
+      "size": "small",
+      "position": "right"
+    },
+    {
+      "class": "Tie",
+      "label": "tie",
+      "confidence": 0.344,
+      "bbox": [
+        287,
+        161,
+        296,
+        181
+      ],
+      "color": "gray",
+      "size": "small",
+      "position": "center"
+    }
+  ],
+  "image27.jpg": [
+    {
+      "class": "Person",
+      "label": "person",
+      "confidence": 0.9471,
+      "bbox": [
+        215,
+        146,
+        585,
+        533
+      ],
+      "color": "red",
+      "size": "large",
+      "position": "center"
+    },
+    {
+      "class": "Truck",
+      "label": "truck",
+      "confidence": 0.5021,
+      "bbox": [
+        226,
+        255,
+        292,
+        286
+      ],
+      "color": "gray",
+      "size": "small",
+      "position": "left"
+    },
+    {
+      "class": "Bus",
+      "label": "bus",
+      "confidence": 0.3243,
+      "bbox": [
+        105,
+        241,
+        156,
+        280
+      ],
+      "color": "gray",
+      "size": "small",
+      "position": "left"
+    }
+  ],
+  "image28.jpg": [
+    {
+      "class": "Person",
+      "label": "person",
+      "confidence": 0.9464,
+      "bbox": [
+        489,
+        104,
+        817,
+        405
+      ],
+      "color": "blue",
+      "size": "medium",
+      "position": "right"
+    },
+    {
+      "class": "Tie",
+      "label": "tie",
+      "confidence": 0.745,
+      "bbox": [
+        660,
+        238,
+        690,
+        265
+      ],
+      "color": "blue",
+      "size": "small",
+      "position": "right"
+    },
+    {
+      "class": "Chair",
+      "label": "chair",
+      "confidence": 0.5828,
+      "bbox": [
+        27,
+        229,
+        113,
+        404
+      ],
+      "color": "white",
+      "size": "small",
+      "position": "left"
+    }
+  ]
+}

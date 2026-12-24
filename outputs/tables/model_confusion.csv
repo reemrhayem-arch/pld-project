@@ -1,0 +1,4 @@
+dialect_model,negative,neutral,positive
+negative,746,52,85
+neutral,74,85,55
+positive,63,23,268

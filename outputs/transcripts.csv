@@ -1,0 +1,6 @@
+track_id,duration_s,detected_language,model_size,processing_time_s
+track1,295.0,ar (forced),small,169.4
+track2,72.3,ar (forced),small,14.4
+track3,172.7,ar (forced),small,47.2
+track4,151.4,ar (forced),small,57.6
+track5,248.1,ar (forced),small,117.5
