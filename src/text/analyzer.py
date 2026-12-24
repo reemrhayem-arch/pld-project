@@ -5,7 +5,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from .entities import top_entities
+from .entities import drop_preposition, fix_type, top_entities
 from .model_utils import ensure_loadable
 
 log = logging.getLogger(__name__)
@@ -33,7 +33,7 @@ class TextAnalyzer:
         entities = self.ner(texts, batch_size=self.batch_size)
         results = []
         for sentiment, found in zip(sentiments, entities):
-            ents = [{"type": ENTITY_TYPES[e["entity_group"]], "text": e["word"]}
+            ents = [{"type": fix_type(ENTITY_TYPES[e["entity_group"]], e["word"]), "text": e["word"]}
                     for e in found if e["entity_group"] in ENTITY_TYPES]
             results.append({"sentiment": sentiment["label"],
                             "sentiment_score": round(float(sentiment["score"]), 4),
@@ -43,6 +43,7 @@ class TextAnalyzer:
     def run(self, df: pd.DataFrame, out_dir: Path) -> None:
         """Analyse the cleaned comments and write the results, plot and top-10 table."""
         results = pd.DataFrame(self.analyze(df["clean_text"].tolist()))
+        results["entities"] = [drop_preposition(e, raw) for e, raw in zip(results["entities"], df["text"])]
         table = pd.concat([df[["comment_id"]].reset_index(drop=True),
                            df["clean_text"].rename("text").reset_index(drop=True), results], axis=1)
         ranked = top_entities(table.assign(

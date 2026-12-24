@@ -1,5 +1,7 @@
 # PLDS Project 1: Specialised Models Pipeline
 
+Team: Reem Rhayem (10659), Rana Elhajj (10681). Instructor: Dr. Hussein Hazimeh, 2026–2027.
+
 Arabic/Lebanese news content from the public Al Jadeed Facebook page: comments (AraBERT-family
 sentiment + NER), images (YOLO + Python classes) and speech (Whisper). Python >= 3.10.
 
@@ -28,7 +30,7 @@ sentiment + NER), images (YOLO + Python classes) and speech (Whisper). Python >=
 annotated/, transcripts/, transcripts.csv, transcript_results.csv, run_info.json
 
 ## Data notes
-Authors are replaced by user_001, ... Mentions of commenters are replaced by [USER] (not exhaustive).
+Authors are replaced by user_001, ... Mentions of commenters are replaced by [USER] (not exhaustive; a manual pass was also applied to the saved data, so re-scraping needs a new check).
 `data/post_urls.txt` lists the posts that returned comments.
 
 ## AI assistance
