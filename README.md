@@ -1,6 +1,9 @@
 # PLDS Project 1: Specialised Models Pipeline
 
 Team: Reem Rhayem (10659), Rana Elhajj (10681). Instructor: Dr. Hussein Hazimeh, 2026–2027.
+## Project Repository
+
+GitHub Repository: https://github.com/reemrhayem-arch/pld-project
 
 Arabic/Lebanese news content from the public Al Jadeed Facebook page: comments (AraBERT-family
 sentiment + NER), images (YOLO + Python classes) and speech (Whisper). Python >= 3.10.
