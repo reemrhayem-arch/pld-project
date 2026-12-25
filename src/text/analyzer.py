@@ -14,7 +14,7 @@ SENTIMENT_MODEL = "CAMeL-Lab/bert-base-arabic-camelbert-da-sentiment"
 NER_MODEL = "hatmimoha/arabic-ner"
 ENTITY_TYPES = {"PERSON": "PER", "LOCATION": "LOC", "ORGANIZATION": "ORG"}
 
-
+# Sentiment and NER with Arabic BERT models
 class TextAnalyzer:
     """Labels texts with sentiment and PER/LOC/ORG entities, in batches."""
 
