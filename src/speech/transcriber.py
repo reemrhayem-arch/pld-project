@@ -7,7 +7,7 @@ import pandas as pd
 
 log = logging.getLogger(__name__)
 
-
+# Speech-to-text with Whisper 
 class SpeechTranscriber:
     """Transcribes 16 kHz mono tracks with language forced to Arabic."""
 
