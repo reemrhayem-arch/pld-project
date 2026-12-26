@@ -49,7 +49,7 @@ Next Steps:
 | yt-dlp (not Apify) | 24/12/2026 | 5 audio tracks, 15.7 minutes total |
 
 Data Cleaning:
-- 1 duplicate image removed manually.
+- 1 duplicate image removed 
 - 1,451 comments retained after cleaning.
 - 26 comments removed:
   - 16 empty, URL-only or emoji-only comments.
