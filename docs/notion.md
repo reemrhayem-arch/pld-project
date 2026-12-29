@@ -21,7 +21,7 @@ Platform: Facebook (Al Jadeed)
 | YOLO + classes | Done | Reem | [24/12/2026] |
 | Whisper | Done | Rana | [24/12/2026] |
 | Repo + README | Done | Reem, Rana | [24/12/2026] |
-| Report | Doing | Reem, Rana | [24/12/2026] |
+| Report | Done | Reem, Rana | [24/12/2026] |
 | Presentation + demo | To do | Reem, Rana | 07/01/2027 |
 
 ## 3. MEETING NOTES
