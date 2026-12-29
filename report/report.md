@@ -88,7 +88,7 @@ The language of Whisper is forced to Arabic (`ar`), so that short noisy segments
 
 ## 4.2 Text processing
 
-Comments longer than 512 tokens are truncated for sentiment. NER entities are grouped with the `first` aggregation strategy. Three light rules are applied afterwards: a preposition attached to a known place name is removed, country names tagged as organisations are relabelled as locations, and the name علي is discarded when it comes from the preposition على (a side effect of unifying the ya forms).
+Comments longer than 512 tokens are truncated for sentiment. NER entities are grouped with the `first` aggregation strategy. Four light rules are applied afterwards: a preposition attached to a known place name is removed, country names tagged as organisations are relabelled as locations, and the name علي is discarded when it comes from the preposition على (a side effect of unifying the ya forms); and in the top-10 table, spellings that differ only by an attached و or a final ة/ه are counted together.
 
 ## 4.3 Object attributes and classes
 
@@ -151,15 +151,15 @@ The model extracted 358 person, 299 location and 186 organisation mentions.
 | Rank | Entity | Count |
 |---|---|---|
 | 1 | نواف سلام | 9 |
-| 2 | حسن | 8 |
-| 3 | نواف | 8 |
+| 2 | نواف | 9 |
+| 3 | حسن | 8 |
 | 4 | علي | 7 |
 | 5 | ترامب | 6 |
-| 6 | جوزيف عازار | 5 |
-| 7 | جوزيف | 5 |
-| 8 | جوزيف عون | 4 |
-| 9 | الطيبي | 4 |
-| 10 | زميره | 4 |
+| 6 | حسن زميرة | 6 |
+| 7 | جوزيف عازار | 5 |
+| 8 | جوزيف | 5 |
+| 9 | جوزيف عون | 4 |
+| 10 | شارل جبور | 4 |
 
 ### Locations
 
@@ -180,12 +180,12 @@ The model extracted 358 person, 299 location and 186 organisation mentions.
 
 | Rank | Entity | Count |
 |---|---|---|
-| 1 | الجيش | 23 |
+| 1 | الجيش | 26 |
 | 2 | حزب الله | 14 |
 | 3 | الجيش اللبناني | 9 |
 | 4 | حزب الشيطان | 4 |
-| 5 | زميرة | 3 |
-| 6 | والجيش | 3 |
+| 5 | زميره | 3 |
+| 6 | السعودية | 3 |
 | 7 | الدفاع المدني | 3 |
 | 8 | حزب المزابل | 3 |
 | 9 | حزب المزابل الايراني | 3 |
