@@ -366,7 +366,7 @@ Reading the transcripts shows spelling and word errors. These are our readings o
 | أباما | أوباما | track5 |
 | النوبب | النواب | track5 |
 
-The prepared news reports (tracks 3 and 4) read more clearly than the conversational audio (tracks 1 and 5). The errors are mainly letters replaced or dropped, broken words, and wrong names of people and places. The number of examples per track is not an error rate: mistakes are easier to identify in clear speech.
+Tracks 2 and 4 read most clearly. Track 3 is understandable but has more broken phrases, and the conversational audio (tracks 1 and 5) is the hardest to follow. The errors are mainly letters replaced or dropped, broken words, and wrong names of people and places. The number of examples per track is not an error rate: mistakes are easier to identify in clear speech.
 
 ## 5.5 Bonus: analysis of the transcripts
 
