@@ -136,6 +136,14 @@ Negative comments clearly dominate, which is plausible for political news. These
 | تحليل منطقي | neutral | 0.65 | Approval, not neutral |
 | بيشبه مامون ابن كامل الضبع بمسلسل باب الحارة 😂 | positive | 0.85 | Mockery |
 | يارب سترك وعفوك.. | positive | 0.86 | Anxious prayer, not clearly positive |
+| و سلملي علي هيبة الدولة.. و السيادة.. و علي سور الوطن.. | positive | 0.98 | Sarcasm about the state, not praise |
+| بس تراجعت عن قراراتها الدولة يعني علي السلام يا وطن | positive | 0.93 | Despair about the country |
+| الله يعينك معاليك 🤨 | positive | 0.92 | Doubtful tone, the emoji signals criticism |
+| الذكاء الصناعي يعمل اي شئ الا انو الاهلي ياخد الدوري السنادي 😂 | positive | 0.91 | Mockery of a football club |
+| حاضر بابا سنفور بكرا بنخابرو، اي شي تاني ؟ 😊 | positive | 0.74 | Sarcastic reply |
+| هل اصبحت الحماقة والجنون. معيارا لقيادة العالم.؟! | neutral | 0.70 | Criticism, so negative |
+| يا قسطل: هيبة الدولة 😂😂 | positive | 0.95 | Mockery of the state |
+| ماشاء الله هو جماعة السمن العربي والثريد 😂😂 | positive | 0.97 | Sarcasm, not praise |
 
 The errors mostly involve irony, very short comments and religious formulas used to express worry.
 
@@ -195,6 +203,22 @@ The same person can appear under several forms (first name alone and full name),
 
 
 
+
+### Entity errors
+
+Examples of wrong entities found in the comments:
+
+| Entity | Model tag | What is wrong |
+|---|---|---|
+| سيبيريا | ORG | A place (Siberia), not an organisation |
+| الكوسا | LOC | A vegetable in a joke, not a place |
+| الكاتيوشا | LOC | A rocket launcher, not a place |
+| برافو | PER | The word bravo, not a person |
+| ايه | ORG | The word yes, not an organisation |
+| dawleh | PER | Arabizi for the state, not a person |
+| زميره | ORG | A surname tagged PER in other comments |
+
+Most are ordinary words, jokes or Arabizi tagged as names, or one name given different types.
 
 ## 5.3 Images
 
@@ -260,10 +284,22 @@ The same person can appear under several forms (first name alone and full name),
 | image28.jpg | Tie | blue | small | right | 0.74 |
 | image28.jpg | Chair | white | small | left | 0.58 |
 
-People are detected with high confidence. Some other labels are wrong: a door in image 14 is labelled refrigerator, the painting in image 16 is labelled TV, and a red cloth in image 21 is labelled truck. Low-confidence boxes deserve the most caution.
+People are detected with high confidence. Some other labels are wrong, as listed below. Low-confidence boxes deserve the most caution.
 
 
 
+
+### Detection errors
+
+We checked the doubtful boxes by eye:
+
+| Image | Predicted | What it shows |
+|---|---|---|
+| image14.jpg | refrigerator (0.54) | A door |
+| image16.jpg | tv (0.31) | A wall painting |
+| image21.jpg | truck (0.31) | A red cloth |
+| image27.jpg | bus (0.32) | A fire engine |
+| image5.jpg | truck (0.70) | An SUV |
 
 ## 5.4 Speech
 
@@ -295,12 +331,42 @@ Reading the transcripts shows spelling and word errors. These are our readings o
 
 | Transcribed | Likely intended | Track |
 |---|---|---|
+| المجس العدلي | المجلس العدلي | track1 |
+| موسى سادر | موسى الصدر | track1 |
+| جدوة الأعمان | جدول الأعمال | track1 |
+| المجلسة عدلي | المجلس العدلي | track1 |
+| يحرب على الفتنة | يحرض على الفتنة | track2 |
+| الرئاس الأولى | الرئاسة الأولى | track2 |
+| دفلماسية | الدبلوماسية | track2 |
+| الأماركي | الأميركي | track2 |
+| الشعون | الشؤون | track2 |
 | فوان إن معدودة | ثوان معدودة | track3 |
 | مكبيرات صوت | مكبرات صوت | track3 |
+| شحينات | شاحنات | track3 |
+| لم يعتقدرا على | لم يعد قادرا على | track3 |
+| تضفق | تدفق | track3 |
+| القدرة الإسعابية | القدرة الاستيعابية | track3 |
+| إضارة المكاب | إدارة المكب | track3 |
+| استعاب | استيعاب | track3 |
+| المتروحة | المطروحة | track3 |
+| ولو جسيان | ولوجستياً | track3 |
+| تجذبات | تجاذبات | track3 |
 | السبط | السبت | track4 |
 | الإقلاعة | الإقلاع | track4 |
+| السرطات البحرينية | السلطات البحرينية | track4 |
+| صحبت منه | سحبت منه | track4 |
+| القادي | القاضي | track4 |
+| سفاره | سفر | track4 |
+| السلوطات | السلطات | track4 |
+| وقحسن الشئير | اللواء حسن شقير | track4 |
+| السلطة اللونانية | السلطة اللبنانية | track5 |
+| موزين القوة | موازين القوة | track5 |
+| تنفيزية | تنفيذية | track5 |
+| تفاود | تفاوض | track5 |
+| أباما | أوباما | track5 |
+| النوبب | النواب | track5 |
 
-The prepared news reports (tracks 3 and 4) read more clearly than the conversational audio (tracks 1 and 5).
+The prepared news reports (tracks 3 and 4) read more clearly than the conversational audio (tracks 1 and 5). The errors are mainly letters replaced or dropped, broken words, and wrong names of people and places. The number of examples per track is not an error rate: mistakes are easier to identify in clear speech.
 
 ## 5.5 Bonus: analysis of the transcripts
 
