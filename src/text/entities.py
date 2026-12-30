@@ -26,6 +26,18 @@ def normalise(name: str) -> str:
     return name
 
 
+def merge_key(name: str, seen: set[str]) -> str:
+    """Key that joins spellings of one name: attached 'و' and final ة/ه."""
+    fold = lambda n: n[:-1] + "ه" if n.endswith("ة") else n
+    key = fold(name)
+    rest = key[1:]
+    # Strip 'و' only before the article or a name that also appears alone,
+    # so that names such as 'وليد' stay whole.
+    if key.startswith("و") and (rest.startswith("ال") or rest in {fold(n) for n in seen}):
+        return rest
+    return key
+
+
 def fix_type(kind: str, name: str) -> str:
     """Return LOC for a country name, otherwise keep the model's type."""
     return "LOC" if normalise(name) in COUNTRIES else kind
@@ -52,16 +64,26 @@ def drop_preposition(entities: list[dict], original: str) -> list[dict]:
 
 def top_entities(table: pd.DataFrame, limit: int = 10) -> pd.DataFrame:
     """Return the most frequent entities per type from a results table."""
-    counts: Counter = Counter()
+    found = []
     for cell in table["entities"]:
         for entity in json.loads(cell):
             name = normalise(entity["text"])
             if len(name) > 1 and name not in NOISE:
-                counts[(entity["type"], name)] += 1
+                found.append((entity["type"], name))
+    seen = {name for _, name in found}
+    counts: Counter = Counter()
+    spellings: dict[str, Counter] = {}
+    for kind, name in found:
+        key = merge_key(name, seen)
+        counts[(kind, key)] += 1
+        spellings.setdefault(key, Counter())[name] += 1
+    # Show the most common spelling, preferring one without the attached 'و'.
+    shown = {key: max(c, key=lambda n: (not (n.startswith("و") and not key.startswith("و")), c[n]))
+             for key, c in spellings.items()}
     rows = []
     for kind in TYPES:
         ranked = Counter({n: c for (t, n), c in counts.items() if t == kind}).most_common(limit)
-        rows += [{"type": kind, "rank": i, "entity": n, "count": c}
+        rows += [{"type": kind, "rank": i, "entity": shown[n], "count": c}
                  for i, (n, c) in enumerate(ranked, 1)]
     return pd.DataFrame(rows)
 
