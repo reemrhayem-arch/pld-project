@@ -6,7 +6,7 @@ Team: Reem Rhayem (10659), Rana Elhajj (10681). Instructor: Dr. Hussein Hazimeh,
 GitHub Repository: https://github.com/reemrhayem-arch/pld-project
 
 Arabic/Lebanese news content from the public Al Jadeed Facebook page: comments (AraBERT-family
-sentiment + NER), images (YOLO + Python classes) and speech (Whisper). Python >= 3.10.
+sentiment + NER), images (YOLO + Python classes) and speech (Whisper). Python >= 3.12.
 
 ## Setup
     python -m venv .venv
