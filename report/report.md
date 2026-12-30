@@ -419,7 +419,7 @@ The pipeline collects the three modalities and produces structured results with 
 | Member | Contribution |
 |---|---|
 | Reem Rhayem (10659) | Data acquisition with Apify (comments, images, audio), cleaning and anonymisation, image task (YOLO, attributes, Python classes) |
-| Rana Elhajj (10681) | Text task (AraBERT sentiment and NER), speech task (Whisper), model comparison and Streamlit demo |
+| Rana Elhajj (10681) | Text task (Arabic BERT (CAMeLBERT) sentiment and NER), speech task (Whisper), model comparison and Streamlit demo |
 
 Both members worked together on the Git repository, checking the results, the report and the presentation.
 
